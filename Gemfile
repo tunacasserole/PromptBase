@@ -54,7 +54,7 @@ gem "omniauth-github", "~> 2.0.0"
 gem "oauth2", "~> 2.0"
 
 # QR code generation
-gem "rqrcode", "~> 2.0"
+gem "rqrcode", "~> 3.1"
 gem "haikunator"
 
 # Markdown processing for blog posts
